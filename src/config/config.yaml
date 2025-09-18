@@ -1,0 +1,17 @@
+
+# Default parameters; override via CLI flags
+asset: "BTC-USD"
+timeframe: "1h"
+risk:
+  max_position_pct: 0.2
+  stop_loss_pct: 0.02
+  take_profit_pct: 0.04
+strategy:
+  ema_fast: 12
+  ema_slow: 26
+  rsi_period: 14
+backtest:
+  starting_cash: 10000
+  fee_bps: 5
+cache:
+  dir: ".cache"

@@ -1,0 +1,18 @@
+
+# Core
+pandas>=2.2
+numpy>=1.26
+pydantic>=2.8
+pydantic-settings>=2.4
+python-dotenv>=1.0
+requests>=2.32
+tqdm>=4.66
+matplotlib>=3.9
+
+# Backtesting & stats
+scipy>=1.13
+
+# Optional: ML (comment out if you don't need LSTM)
+torch>=2.3; platform_system != "Darwin" or platform_machine != "arm64"
+# For Apple Silicon (uncomment if needed)
+# torch>=2.3; platform_system == "Darwin" and platform_machine == "arm64"

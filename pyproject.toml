@@ -1,0 +1,11 @@
+
+[project]
+name = "cryptotraderai"
+version = "0.1.0"
+description = "Modular crypto trading research stack (LSTM + signals + backtester + broker adapters)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name="CryptoTraderAI"}]
+
+[tool.black]
+line-length = 100
